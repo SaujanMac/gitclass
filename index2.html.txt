@@ -1,0 +1,8 @@
+<!doctype html>
+<head>
+<title>push</title>
+</head>
+<body bg color ="cyan">
+Hello 
+</body>
+</html>
